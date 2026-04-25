@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - Kyankima Women's Cooperative</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+    <h1>Kyankima Women's Cooperative</h1>
+    <div id="sideNav">
+    <nav>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="health.html">Health Tips</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+    <div id="menuBtn">
+        <img src="images/menu.png" id="menu">
+    </div>
+
+<section>
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>1. Where are you located?</h3>
+    <p>We are located in Mukono District, Uganda.</p>
+
+    <h3>2. Do you deliver products?</h3>
+    <p>Yes, we arrange deliveries within nearby areas.</p>
+
+    <h3>3. How can I place an order?</h3>
+    <p>Contact us via phone or email.</p>
+
+    <h3>4. Are your products organic?</h3>
+    <p>Most of our agricultural products are grown naturally.</p>
+
+    <h3>5. Do you accept mobile money?</h3>
+    <p>Yes, we accept MTN and Airtel Mobile Money.</p>
+
+    <h3>6. Can I visit your cooperative?</h3>
+    <p>Yes, visits are welcome during working hours.</p>
+
+</section>
+
+<footer>
+    <p>© 2026 Kyankima Women's Cooperative</p>
+</footer>
+
+<script>
+        var menuBtn = document.getElementById("menuBtn") 
+        var sideNav = document.getElementById("sideNav") 
+        var menu = document.getElementById("menu")
+        
+        sideNav.style.right == "-250px"
+
+        menuBtn.onclick = function () {
+            if (sideNav.style.right == "-250px") {
+                sideNav.style.right = "0"
+                menu.src = "images/close.png"
+            }
+            else{
+                sideNav.style.right = "-250px";
+                menu.src = "images/menu.png"
+            }
+        }
+        var scroll = new smoothscroll('a[href*="#"]', {
+            speed: 1000,
+            speedAsDuration:true
+        });
+
+    </script>
+
+</body>
+</html>
